@@ -208,6 +208,6 @@ MIT License - voir le fichier `LICENSE` pour plus de détails.
 
 Projet réalisé dans le cadre d'un exercice technique pour SensCritique.
 
-- **Auteur** : [Votre Nom]
-- **Email** : [votre.email@example.com]
-- **LinkedIn** : [Votre Profil LinkedIn]
+- **Auteur** : Daoudi Amir
+- **Email** : daoudiamirsalaheddine@gmail.com
+- **LinkedIn** : [\[LinkedIn\]](https://www.linkedin.com/in/amir-salah-eddine-daoudi/)
